@@ -1,0 +1,82 @@
+{
+  "Apple Scab": {
+    "description": "Apple scab is a fungal disease caused by Venturia inaequalis. It is one of the most economically important diseases of apple trees worldwide, causing significant yield and quality losses.",
+    "symptoms": [
+      "Olive-green to brown velvety spots on leaves",
+      "Lesions on fruit surfaces that turn dark and corky",
+      "Premature leaf drop in severe infections",
+      "Scabby, cracked fruit skin",
+      "Stunted or deformed fruit in heavy infections"
+    ],
+    "prevention": [
+      "Apply approved fungicides during the primary infection period (pink bud to petal fall)",
+      "Remove and destroy fallen leaves and infected plant material",
+      "Prune trees to improve air circulation",
+      "Choose scab-resistant apple varieties when planting",
+      "Monitor weather conditions — cool, wet springs favour disease spread"
+    ],
+    "severity": "High",
+    "pathogen": "Venturia inaequalis (fungus)",
+    "favorable_conditions": "Cool, wet weather in spring and early summer"
+  },
+  "Black Rot": {
+    "description": "Black rot is caused by the fungus Botryosphaeria obtusa. It attacks all above-ground parts of the apple tree including fruit, leaves, and bark, causing significant losses if left unmanaged.",
+    "symptoms": [
+      "Circular, brownish-black lesions on fruit",
+      "Frog-eye leaf spot — small purple spots with tan centres on leaves",
+      "Mummified fruit that remains on the tree",
+      "Cankers on limbs and branches",
+      "Rotting that starts at the calyx end of fruit"
+    ],
+    "prevention": [
+      "Remove mummified fruit and dead wood from trees and orchard floor",
+      "Prune out cankered wood and seal wounds",
+      "Apply protective fungicides during the growing season",
+      "Maintain tree vigor through proper nutrition and irrigation",
+      "Avoid mechanical injuries to bark which create entry points"
+    ],
+    "severity": "High",
+    "pathogen": "Botryosphaeria obtusa (fungus)",
+    "favorable_conditions": "Warm, humid weather; wounds or stress on trees"
+  },
+  "Cedar Apple Rust": {
+    "description": "Cedar apple rust is caused by the fungus Gymnosporangium juniperi-virginianae. This disease requires two host plants — apple (or crabapple) and eastern red cedar or other juniper species — to complete its life cycle.",
+    "symptoms": [
+      "Bright orange-yellow spots on the upper surface of leaves",
+      "Tube-like structures (aecia) on the underside of infected leaves",
+      "Small orange lesions on young fruit",
+      "Distorted or stunted fruit",
+      "Premature leaf drop in heavy infections"
+    ],
+    "prevention": [
+      "Remove nearby cedar or juniper trees where feasible",
+      "Apply fungicides from pink bud stage through the first few weeks after petal fall",
+      "Plant rust-resistant apple varieties",
+      "Monitor local juniper trees for orange gelatinous galls in spring",
+      "Rake and dispose of fallen leaves in autumn"
+    ],
+    "severity": "Moderate",
+    "pathogen": "Gymnosporangium juniperi-virginianae (fungus)",
+    "favorable_conditions": "Alternate host (juniper/cedar) nearby; wet spring weather"
+  },
+  "Healthy": {
+    "description": "The apple leaf appears healthy with no visible signs of disease, pest damage, or nutritional deficiency. Healthy apple trees produce better yields and are more resilient to environmental stresses.",
+    "symptoms": [
+      "Vibrant green leaf colour",
+      "No spots, lesions, or discolouration",
+      "Firm, uniform leaf texture",
+      "Normal leaf size and shape",
+      "No visible pest damage or powdery coating"
+    ],
+    "prevention": [
+      "Maintain regular orchard scouting to catch problems early",
+      "Follow an integrated pest management (IPM) programme",
+      "Ensure balanced soil nutrition and adequate irrigation",
+      "Prune annually to maintain good canopy airflow",
+      "Keep records of any disease or pest observations over time"
+    ],
+    "severity": "None",
+    "pathogen": "N/A",
+    "favorable_conditions": "N/A"
+  }
+}

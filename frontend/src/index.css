@@ -1,0 +1,155 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(16, 185, 129, 0.2) transparent;
+  }
+  *::-webkit-scrollbar {
+    width: 6px;
+  }
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  *::-webkit-scrollbar-thumb {
+    background-color: rgba(16, 185, 129, 0.2);
+    border-radius: 20px;
+  }
+  *::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(16, 185, 129, 0.4);
+  }
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #f8faf9;
+    color: #0f172a;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(16, 185, 129, 0.12);
+    box-shadow: 0 20px 40px -15px rgba(16, 185, 129, 0.06), 0 1px 3px 0 rgba(0, 0, 0, 0.04);
+  }
+
+  .glass-card-hover {
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .glass-card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 28px 50px -15px rgba(16, 185, 129, 0.12), 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+    border-color: rgba(16, 185, 129, 0.25);
+  }
+
+  .glass-header {
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(16, 185, 129, 0.08);
+  }
+
+  .light-mesh {
+    background-image: 
+      radial-gradient(at 10% 10%, rgba(34, 197, 94, 0.07) 0px, transparent 40%),
+      radial-gradient(at 90% 15%, rgba(16, 185, 129, 0.08) 0px, transparent 45%),
+      radial-gradient(at 50% 60%, rgba(5, 150, 105, 0.04) 0px, transparent 50%),
+      radial-gradient(at 85% 85%, rgba(52, 211, 153, 0.06) 0px, transparent 40%),
+      radial-gradient(at 15% 90%, rgba(16, 185, 129, 0.05) 0px, transparent 45%);
+  }
+
+  .text-gradient {
+    background: linear-gradient(135deg, #047857 0%, #10b981 50%, #059669 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-dark {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #334155 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-warm {
+    background: linear-gradient(135deg, #d97706 0%, #dc2626 50%, #db2777 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .glow-green-subtle {
+    box-shadow: 0 10px 30px -8px rgba(16, 185, 129, 0.25);
+  }
+
+  .glow-card-green {
+    box-shadow: 0 20px 40px -12px rgba(16, 185, 129, 0.15), 0 0 0 1px rgba(16, 185, 129, 0.12);
+  }
+
+  .glow-card-red {
+    box-shadow: 0 20px 40px -12px rgba(239, 68, 68, 0.15), 0 0 0 1px rgba(239, 68, 68, 0.15);
+  }
+
+  .glow-card-amber {
+    box-shadow: 0 20px 40px -12px rgba(245, 158, 11, 0.15), 0 0 0 1px rgba(245, 158, 11, 0.15);
+  }
+
+  .animate-scan-light {
+    animation: scanLight 2.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  }
+
+  .animate-float-slow {
+    animation: floatSlow 7s ease-in-out infinite;
+  }
+
+  .animate-pulse-soft {
+    animation: pulseSoft 3s ease-in-out infinite;
+  }
+
+  .animate-shimmer {
+    animation: shimmer 2.5s infinite;
+  }
+
+  .animate-gentle-bob {
+    animation: gentleBob 4s ease-in-out infinite;
+  }
+
+  .animate-spin-slow {
+    animation: spinSlow 20s linear infinite;
+  }
+}
+
+@keyframes scanLight {
+  0% { transform: translateY(-100%); opacity: 0; }
+  15% { opacity: 0.8; }
+  85% { opacity: 0.8; }
+  100% { transform: translateY(100%); opacity: 0; }
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(1deg); }
+}
+
+@keyframes pulseSoft {
+  0%, 100% { transform: scale(1); opacity: 0.6; }
+  50% { transform: scale(1.08); opacity: 0.9; }
+}
+
+@keyframes shimmer {
+  100% { transform: translateX(100%); }
+}
+
+@keyframes gentleBob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
