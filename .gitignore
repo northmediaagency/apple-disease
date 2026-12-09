@@ -5,9 +5,10 @@ __pycache__/
 venv/
 .pytest_cache/
 
-# Local configuration
-.env
-.env.*
+# Local configuration (tracked per project setup)
+# .env
+# .env.*
+!.env
 !.env.example
 
 # Frontend
